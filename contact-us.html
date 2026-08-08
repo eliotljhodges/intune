@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us &mdash; InTune String Ensemble</title>
+<meta name="description" content="Interested in hiring InTune String Ensemble for an event? Email intunestrings@gmail.com or fill out the form on this page.">
+<link rel="canonical" href="https://www.intunestrings.org/contact-us.html">
+
+<meta property="og:site_name" content="InTune String Ensemble">
+<meta property="og:title" content="Contact Us &mdash; InTune String Ensemble">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.intunestrings.org/contact-us.html">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="shell site-header__inner">
+    <a class="brand" href="index.html">InTune String Ensemble</a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+        <path d="M3 7h20M3 13h20M3 19h20" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li><a class="nav__link" href="about.html">About</a></li>
+        <li><a class="nav__link" href="organizations.html">Organizations</a></li>
+        <li><a class="nav__link" href="members.html">Members</a></li>
+        <li><a class="nav__link" href="contact-us.html" aria-current="page">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="page-head shell">
+    <h1>Contact Us</h1>
+    <p>If you are interested in hiring InTune for an event, please contact us by email or by filling out the form below. Thank you!</p>
+  </div>
+
+  <section class="section shell" style="padding-top:1rem;">
+    <div class="contact-grid">
+
+      <div class="contact-details">
+        <dl>
+          <dt>Email</dt>
+          <dd><a href="mailto:intunestrings@gmail.com">intunestrings@gmail.com</a></dd>
+
+          <dt>Based in</dt>
+          <dd>Denver, Colorado</dd>
+
+          <dt>Follow</dt>
+          <dd><a href="https://www.facebook.com/InTune-String-Ensemble-113638172083492/" target="_blank" rel="noopener noreferrer">Facebook</a></dd>
+        </dl>
+      </div>
+
+      <!--
+        FORMSPREE SETUP
+        1. Create a free account at https://formspree.io and add a new form.
+        2. Copy the form's endpoint (looks like https://formspree.io/f/abcdwxyz).
+        3. Replace YOUR_FORM_ID below with the 8-character ID.
+        Until you do that, the form will not deliver mail.
+      -->
+      <form class="contact-form"
+            action="https://formspree.io/f/YOUR_FORM_ID"
+            method="POST">
+
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+
+        <div class="form-field">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="_subject" value="Website inquiry">
+        </div>
+
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+
+        <!-- Spam honeypot: bots fill this, humans never see it. -->
+        <div class="form-hp" aria-hidden="true">
+          <label for="company">Company</label>
+          <input type="text" id="company" name="_gotcha" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button class="btn" type="submit">Send message</button>
+      </form>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <a class="social" href="https://www.facebook.com/InTune-String-Ensemble-113638172083492/" target="_blank" rel="noopener noreferrer" aria-label="InTune String Ensemble on Facebook">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7h-2.5V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12Z"/></svg>
+    </a>
+    <p class="site-footer__brand">InTune String Ensemble</p>
+    <p>Denver, Colorado &middot; A 501(c)(3) nonprofit organization</p>
+    <p><a href="mailto:intunestrings@gmail.com">intunestrings@gmail.com</a></p>
+    <p>&copy; <span id="year">2026</span> InTune String Ensemble</p>
+  </div>
+</footer>
+
+<script src="js/nav.js" defer></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
